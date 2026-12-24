@@ -1,0 +1,37 @@
+[
+  {
+    "strategy": "auto",
+    "status": "optimal",
+    "cost": 355.84
+  },
+  {
+    "strategy": "astar",
+    "status": "optimal",
+    "cost": 355.84
+  },
+  {
+    "strategy": "dfs",
+    "status": "optimal",
+    "cost": 355.84
+  },
+  {
+    "strategy": "brfs",
+    "status": "optimal",
+    "cost": 355.84
+  },
+  {
+    "strategy": "best",
+    "status": "optimal",
+    "cost": 355.84
+  },
+  {
+    "strategy": "cbfs",
+    "status": "optimal",
+    "cost": 355.84
+  },
+  {
+    "strategy": "sanr",
+    "status": "feasible",
+    "cost": 895.9599999999999
+  }
+]

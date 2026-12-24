@@ -1,0 +1,50 @@
+{
+  "source": "C:\\Users\\10763\\Desktop\\rail-shunting-h5-updated",
+  "files": [
+    {
+      "file": "app.js",
+      "sourceSha256": "b04094a886ab214286823d0b426087d321644fa9f3c238c0bc9a82e832388211",
+      "outputSha256": "703d6f3a6fb71f53cb88c81e92b692e57272f2d6c8a1ba49f5c93216b68b39ef"
+    },
+    {
+      "file": "index.html",
+      "sourceSha256": "615de805edf879ac1c18aee9edb38143cee4d15ee92753436993c2850119b5ce",
+      "outputSha256": "640b0fc724b3da08fdc3ab4a2ebf52acc4c184b362eb7f962b60c4a229e18689"
+    },
+    {
+      "file": "solver-worker.js",
+      "sourceSha256": "ef890115127628266370f5b1f5a6b17b5fa0babd6d7352312eae1236b069d013",
+      "outputSha256": "ef890115127628266370f5b1f5a6b17b5fa0babd6d7352312eae1236b069d013"
+    },
+    {
+      "file": "solver.js",
+      "sourceSha256": "938805438b079e84431991afe54d2d3322df8478844a4ce0cd61469f2a0df8aa",
+      "outputSha256": "35867a397600442840f4a01f9f7867345f19d505e192307e55d1988d331c6729"
+    },
+    {
+      "file": "styles.css",
+      "sourceSha256": "42ab2147cbac285fb8fa2248c66299c8195677b03b0402a0889dad25be16aa0e",
+      "outputSha256": "42ab2147cbac285fb8fa2248c66299c8195677b03b0402a0889dad25be16aa0e"
+    },
+    {
+      "file": "yard-model.js",
+      "sourceSha256": "014d9ccb8c52319b006506c2006171fe74ac5036d4a3ff417293b5d043d0aa09",
+      "outputSha256": "014d9ccb8c52319b006506c2006171fe74ac5036d4a3ff417293b5d043d0aa09"
+    },
+    {
+      "file": "更新说明.md",
+      "sourceSha256": "dc778292bb0ca9be31f9024bac6ca501bc3b3f887af6aac8f0fde7fe482137f4",
+      "outputSha256": "26624be74b613819414733c87add3d3ce087c63f84fb17f9d15f38350e8a32f0"
+    },
+    {
+      "file": "算法说明.md",
+      "sourceSha256": "e2ae606811e7b542bbca32a21badb3525f2a4a79ace82e96ce4937881ee4f85b",
+      "outputSha256": "6165d106e61e6eb54511d73f82ce14939fd58a6fa2fbdd510ef4f5b0852f377c"
+    },
+    {
+      "file": "部署说明.md",
+      "sourceSha256": "2b96a2c074ceb36a5ff052329fe03bfb8ca463d65c0309f069523e02af68f02a",
+      "outputSha256": "4a1aa9bc55cc64b0d538f84a13b9730fa5e63fb66690dfff4145a21c02d5354c"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "health": {
+    "ok": true,
+    "backendVersion": "3.0.0-scip",
+    "scip": "10.0.2",
+    "candidateGeneration": "no-good-enumeration",
+    "threads": "auto"
+  },
+  "report": [
+    {
+      "entry": "rail-shunting-h5-scip/index.html",
+      "status": "optimal",
+      "cost": 713.1800000000001,
+      "steps": 6
+    },
+    {
+      "entry": "平面调车_SCIP_在线预览.html",
+      "status": "optimal",
+      "cost": 713.1800000000001,
+      "steps": 6
+    },
+    {
+      "scip": {
+        "cost": 713.1800000000001,
+        "comparison": {
+          "requestedEngine": "scip",
+          "selectedEngine": "browser",
+          "scip": {
+            "status": "feasible",
+            "totalCost": 836.38,
+            "totalTimeSeconds": 836.38,
+            "roundCount": 3,
+            "operationCount": 7,
+            "removedRounds": 0
+          },
+          "browser": {
+            "status": "optimal",
+            "totalCost": 713.1800000000001,
+            "totalTimeSeconds": 713.1800000000001,
+            "roundCount": 3,
+            "operationCount": 6,
+            "removedRounds": 0
+          },
+          "guaranteedNotWorseThanBrowser": true
+        }
+      }
+    }
+  ],
+  "errors": []
+}
